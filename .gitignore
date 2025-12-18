@@ -1,0 +1,9 @@
+# Ignorer tous les fichiers CSV
+*.csv
+
+# Ignorer le dossier de données spécifique
+data_after_preprocessing/
+supervised_challenge/data_after_preprocessing/
+
+# Ignorer les fichiers temporaires (checkpoints jupyter)
+.ipynb_checkpoints
